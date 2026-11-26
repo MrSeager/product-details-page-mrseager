@@ -2,6 +2,7 @@
 //Components
 import SectionOne from "./SectionOne";
 import SectionTwo from "./SectionTwo";
+import SectionThree from "./SectionThree";
 //Data
 import productDataJson from "@/src/data/productData.json";
 
@@ -22,6 +23,7 @@ export default function MainComponent({ productData }: MainComponentProps) {
                 <SectionTwo 
                     productData={productData}
                 />
+                <SectionThree />
             </div>
         </main>
     );
