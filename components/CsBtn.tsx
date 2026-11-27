@@ -9,7 +9,7 @@ export default function CsBtn({ title, sect, setSect }: CsBtnProps) {
         <button
             type="button"
             onClick={() => setSect(title)}
-            className={`cursor-pointer outline-none capitalize duration-300 p-3 border-b-2 ${title === sect ? 'text-indigo-700 border-indigo-700' : 'border-transparent text-black'}`} 
+            className={`cursor-pointer outline-none capitalize duration-300 p-3 border-b-2 focus:border-indigo-700 ${title === sect ? 'text-indigo-700 border-indigo-700' : 'border-transparent text-black'}`} 
         >
             {title}
         </button>
