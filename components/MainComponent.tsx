@@ -15,7 +15,7 @@ interface MainComponentProps {
 export default function MainComponent({ productData }: MainComponentProps) {
    
     return (
-        <main className="flex flex-1 w-full flex-col items-center justify-between px-10">
+        <main className="select-none flex flex-1 w-full flex-col items-center justify-between px-10">
             <div className="max-w-[120rem] grid grid-cols-2 gap-2 p-20 bg-white shadow-md rounded-md gap-10">
                 <SectionOne 
                     images={productData[0].imageUrls}
