@@ -23,7 +23,7 @@ export default function SectionOne({ images }: SectionOneProps) {
     };
 
     return(
-        <div className="w-full">
+        <div className="w-full flex flex-col items-center">
             <div className="mb-4 overflow-hidden rounded-xl aspect-4/5 w-full flex items-center">
                 <Image
                     src={selectedImage}

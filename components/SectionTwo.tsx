@@ -43,9 +43,9 @@ export default function SectionTwo({ productData }: SectionTwoProps) {
                 <div className="flex gap-1">
                     {[1, 2, 3, 4, 5].map((star) => (
                         <RatingStar
-                        key={star}
-                        starNumb={star}
-                        rating={productData[0].rating}
+                            key={star}
+                            starNumb={star}
+                            rating={productData[0].rating}
                         />
                     ))}
                 </div>
@@ -70,7 +70,7 @@ export default function SectionTwo({ productData }: SectionTwoProps) {
                         <FaCheck size={25} className={`duration-300 ${itemColor === "green" ? "text-white" : "text-transparent"}`} />
                     </button>
                     <button 
-                        className={`duration-300 cursor-pointer bg-yellow-600 border-3 outline-blue-700 aspec-1/1 rounded-full p-2 ${itemColor === "brown" ? "outline-2 border-white" : "border-yellow-600"}`}
+                        className={`duration-300 cursor-pointer bg-yellow-600 border-3 outline-blue-700 aspect-1/1 rounded-full p-2 ${itemColor === "brown" ? "outline-2 border-white" : "border-yellow-600"}`}
                         onClick={() => setItemColor("brown")}
                     >
                         <FaCheck size={25} className={`duration-300 ${itemColor === "brown" ? "text-white" : "text-transparent"}`} />
@@ -85,31 +85,31 @@ export default function SectionTwo({ productData }: SectionTwoProps) {
                             key={size}
                             type="button"
                             onClick={() => setItemSize(size)}
-                            className={`duration-300 cursor-pointer uppercase font-semibold outline-1 text-black text-lg border py-2 aspect-4/3 rounded-sm ${itemSize === size ? "outline-blue-700 border-blue-700" : "outline-transparent border-gray-300"} focus:outline-blue-700`}
+                            className={`duration-300 cursor-pointer uppercase font-semibold outline-1 text-black text-lg border p-2 aspect-3/1 lg:aspect-3/2 rounded-sm ${itemSize === size ? "outline-blue-700 border-blue-700" : "outline-transparent border-gray-300"} focus:outline-blue-700`}
                         >
                             {size}
                         </button>
                     ))}
                 </div>
-                <div className="flex flex-col gap-3">
-                    <h2 className="text-sm">Quantity</h2>
-                    <div className="flex gap-5 items-center justify-between border border-gray-300 bg-gray-100 rounded-sm">
-                        <button
-                            type="button"
-                            onClick={() => setQuantity(quantity - 1)}
-                            className="cursor-pointer duration-300 p-2 text-[25px] hover:scale-110"
-                        >
-                            <FaMinus size={20} />
-                        </button>
-                        <p className="text-lg font-semibold">{quantity}</p>
-                        <button
-                            type="button"
-                            onClick={() => setQuantity(quantity + 1)}
-                            className="cursor-pointer duration-300 p-2 text-[25px] hover:scale-110"
-                        >
-                            <FaPlus size={20} />
-                        </button>
-                    </div>
+            </div>
+            <div className="flex flex-col gap-3">
+                <h2 className="text-sm">Quantity</h2>
+                <div className="flex gap-5 items-center justify-between border border-gray-300 bg-gray-100 rounded-sm">
+                    <button
+                        type="button"
+                        onClick={() => setQuantity(quantity - 1)}
+                        className="cursor-pointer duration-300 p-2 text-[25px] hover:scale-110"
+                    >
+                        <FaMinus size={20} />
+                    </button>
+                    <p className="text-lg font-semibold">{quantity}</p>
+                    <button
+                        type="button"
+                        onClick={() => setQuantity(quantity + 1)}
+                        className="cursor-pointer duration-300 p-2 text-[25px] hover:scale-110"
+                    >
+                        <FaPlus size={20} />
+                    </button>
                 </div>
             </div>
             <button
