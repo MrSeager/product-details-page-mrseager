@@ -21,7 +21,7 @@ export default function SectionThree () {
                 ensuring that each garment is not just a part of your wardrobe, but a piece of art. Here&apos;s the essenece of what makes our apparel the
                 hallmark for those with an eye for excellence and a heart for the environment.
             </p>
-            <div className="w-full md:max-w-full md:w-full overflow-x-auto border-b">
+            <div className="w-full md:max-w-full md:w-full overflow-x-auto scrollbar-none border-b">
                 <div className="flex w-max gap-3 md:gap-8">
                     <CsBtn 
                         title="sustainability"
@@ -45,7 +45,7 @@ export default function SectionThree () {
                     />
                 </div>
             </div>
-            <div className="flex">
+            <div className="flex w-full">
                 <SectionThreeItem 
                     img='/images/yellow-desktop.jpg'
                     name='sustainability'
@@ -53,7 +53,7 @@ export default function SectionThree () {
                     title="Eco-Frienfly Choice"
                     dis="With our sustainable approach, we curate clothing that makes a statement of care-care for the planet, and for the art of fashion."
                     gridIcons={
-                        <div className="grid grid-cols-2 gap-y-5 gap-x-10">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-10 w-full lg:w-auto">
                             <GridIconItem 
                                 icon={<RiRecycleLine size={30} />}
                                 title="Recycled Materials"
@@ -80,7 +80,7 @@ export default function SectionThree () {
                     title="Uncompromised Comfort"
                     dis="Our garments are a sanctuary of softness, tailored to drape gracefully and allow for freedom of movement."
                     gridIcons={
-                        <div className="grid grid-cols-2 gap-y-5 gap-x-10">
+                        <div className="grid grid-cols-2 gap-y-5 gap-x-10 w-full lg:w-auto">
                             <GridIconItem 
                                 icon={<RiTShirtLine size={30} />}
                                 title="Ergonomic Fits"
@@ -107,7 +107,7 @@ export default function SectionThree () {
                     title="Build to Last"
                     dis="Here's to apparel that you can trust to look as good as new, wear after wear, year after year."
                     gridIcons={
-                        <div className="grid grid-cols-2 gap-y-5 gap-x-10">
+                        <div className="grid grid-cols-2 gap-y-5 gap-x-10 w-full lg:w-auto">
                             <GridIconItem 
                                 icon={<RiStackLine size={30} />}
                                 title="Reinforced Construction"
@@ -134,7 +134,7 @@ export default function SectionThree () {
                     title="Versatile by Design"
                     dis="Our pieces a celebration of versatility, offering a range of styles that are as perfect for a business meeting as they are for a casual brunch."
                     gridIcons={
-                        <div className="grid grid-cols-2 gap-y-5 gap-x-10">
+                        <div className="grid grid-cols-2 gap-y-5 gap-x-10 w-full lg:w-auto">
                             <GridIconItem 
                                 icon={<RiRainbowLine size={30} />}
                                 title="Adaptive Style"
