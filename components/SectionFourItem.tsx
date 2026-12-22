@@ -21,8 +21,8 @@ export default function SectionFourItem({ img, name, color, sale, cost, saleCost
                 <Image 
                     src={img}
                     alt={name}
-                    width={450}
-                    height={450}
+                    width={1000}
+                    height={1000}
                 />
             </div>
             <p className="text-black text-sm">{color}</p>
